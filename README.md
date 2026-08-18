@@ -20,6 +20,8 @@ Internet → [API Gateway (subnet pública)] → [Functions (subnet privada)] �
                                                               [Vault, Object Storage, DB]
 ```
 
+
+
 ### Diagrama de Recursos (Terraform)
 
 ```mermaid
